@@ -36,5 +36,3 @@ Run the build script to automatically set up the virtual environment and attempt
 ./run.sh
 ```
 
-## LICENCE
-This project is licensed under the MIT License.
